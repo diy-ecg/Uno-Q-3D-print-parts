@@ -1,4 +1,4 @@
-**3D print parts for Arduino Uno Q**
+**3D print parts for Arduino UNO Q**
 
 Licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
 
